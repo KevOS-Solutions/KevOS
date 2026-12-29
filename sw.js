@@ -1,7 +1,7 @@
 /* Service worker de Kev OS: solo recursos estáticos; nunca datos personales (TECH-001 §2.4). */
-const VERSION = '866b9ed812d8';
+const VERSION = '65ddfd8c08b2';
 const CACHE = `kevos-shell-${VERSION}`;
-const ASSETS = ["./assets/index-B9TvtE5S.css","./assets/index-CWno3rdW.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
+const ASSETS = ["./assets/index-CnFlW83g.css","./assets/index-DIhJQshl.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   // addAll es atómico: si falta un recurso, la instalación falla y sigue la versión anterior.
